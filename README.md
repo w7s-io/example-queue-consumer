@@ -37,7 +37,7 @@ The consumer stores the latest batch in the `STATE` KV binding and also stores e
 This repo deploys on every push with:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   with:
     token: ${{ github.token }}
 ```
